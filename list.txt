@@ -1,10 +1,10 @@
 RSAC-LIST 1
-num=38
-date=2026-12-21
-ver=
+num=39
+date=2026-12-22
+ver=2.30
 listkey=bd2067333f1d59907bd713557bc00620d7cd5d53ddd0f7855299a8ef869713a3
 cert=63cf36a333aa1cba49146d3eb9f8e47ffd69e37a6e78b564fcc1cbaf6fe5b1c41c893e0f8fabee3fcfcb2806f14ed728da17b6bd07462dbbf0392f2ffad14807
 key=1 move=KBMQ-UQQE-DRIQ5
 rule=bad mayhembot*|mayhembot cheat
 rule=bad mayhemloader*|mayhembot v1.2 loader
-sig=89fdef82eae8a89314b8c1fb012cf65c9679d2f698e709ca3448a301a65eff55ee722c025b21576941c976fa6d8fb9318b66d6de1a2b9ec3fbaa2b45d3479801
+sig=de93df73b597ee71cee3d10be6ed7b28677252e99833814ac8aa4a2ccd461c97d7eaf28648ff21bfd1c8f08f394b4efb0611d23dca33966fadde441fdf1a5005
